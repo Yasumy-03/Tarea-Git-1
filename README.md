@@ -22,3 +22,14 @@ Apasionada por aprender y aplicar nuevas tecnologías en el desarrollo de aplica
 - CRUD de estudiantes con MVC, AJAX y Bootstrap  
 - Sistema de chat estilo WhatsApp (PHP + MySQL + CSS)  
 - Videojuego sencillo en PHP
+
+## Objetivos profesionales
+- Convertirme en desarrolladora full-stack  
+- Seguir aprendiendo frameworks modernos como React y Laravel  
+- Aplicar mis conocimientos en proyectos reales que impacten positivamente a las personas  
+
+## Intereses personales
+- Inteligencia Artificial y Machine Learning  
+- Desarrollo de aplicaciones móviles  
+- Diseño de interfaces de usuario (UI/UX)  
+
