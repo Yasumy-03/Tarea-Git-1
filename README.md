@@ -28,3 +28,8 @@ Apasionada por aprender y aplicar nuevas tecnologías en el desarrollo de aplica
 - Seguir aprendiendo frameworks modernos como React y Laravel  
 - Aplicar mis conocimientos en proyectos reales que impacten positivamente a las personas  
 
+## Intereses personales
+- Inteligencia Artificial y Machine Learning  
+- Desarrollo de aplicaciones móviles  
+- Diseño de interfaces de usuario (UI/UX)  
+
